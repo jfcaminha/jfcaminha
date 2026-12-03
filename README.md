@@ -34,5 +34,5 @@
 ## 📫 Contato
 
 [![E-mail](https://img.shields.io/badge/E--mail-jfcs@cesar.school-FF6A00?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jfcs@cesar.school)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-João_Felipe_Caminha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joão-felipe-caminha-soares-76a1a3427)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-João_Felipe_Caminha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jfcaminha/)
 [![Portfólio](https://img.shields.io/badge/Portfólio-jfcaminha.github.io-080808?style=for-the-badge&logo=githubpages&logoColor=white)](https://jfcaminha.github.io/portfolio/)
